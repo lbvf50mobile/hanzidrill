@@ -34,3 +34,23 @@ the Bugs I never intend to do. So Here it is.
 
 Yep, body. That's all because `--livereload` so one instance with
 `--livereload` and other without. Let the `.bashrc` grow, more aliaces.
+
+## Add new Hanzi fast `shortadd`
+
+The `shortadd` dir contain file wrds.txt - with new chars to to and set of
+scripts. This dir scripts suppose there are a `echo $hanziprefix` environtment
+varibale. 
+
+So the idea is: 
+
+- I add `[Hanzi, PinYin, Eng]` string.
+- A script calculates sound file, gif, and page file.
+- A script generate a collection file.
+
+What I need is just download a gif and a sound file from the:
+
+- https://www.strokeorder.com/
+- https://ttsfree.online/
+
+Because this manual adding Hanzi took to many menthal enery and it "lasts for
+ever", need some tool to grow the number of characters in semiautomatic way.
