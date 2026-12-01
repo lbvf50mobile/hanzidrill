@@ -1,3 +1,31 @@
-{{ page.hnz }} <br/>
-{{ page.pin }} <br/>
-{{ page.eng }} <br/>
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{page.hnz}} {{page.pin}} ({{page.eng}})</title>
+</head>
+{% include style.html %}
+<body>
+  <a href="{{site.baseurl}}/" class="back">← 返回</a>
+<div class="grid">
+<button data-src="{{site.baseurl}}/data/{{ page.hnz }}{{ page.pin }}.mp3">
+  <img src="{{site.baseurl}}/data/{{ page.hnz }}{{ page.pin }}.gif"
+    alt="{{page.eng}}">
+    <span class="hanzi">{{page.hnz}}</span>
+    <span class="pinyin">{{page.pin}}</span>
+    <span class="number">{{page.eng}}</span>
+  </button>
+  <div class="bottom">
+    <button data-src="{{site.baseurl}}/data/{{ page.hnz }}{{ page.pin
+      }}.mp3">{{page.hnz}} {{page.pin}} ({{page.eng}})</button>
+  </div>
+</div>
+<script>
+  const audio = new Audio();
+  document.querySelectorAll('.grid button').forEach(btn => {
+    btn.addEventListener('click', () => { audio.src = btn.dataset.src; audio.play(); });
+  });
+</script>
+</body>
+</html>
