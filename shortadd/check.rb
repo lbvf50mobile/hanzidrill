@@ -1,5 +1,8 @@
 #!/usr/bin/env ruby
 
+# Check and Generate. Why? Because I just want to sleep.
+# But! Ahrrrrr need to continue.
+
 raise "Need file name" if ARGV.empty?
 words = ARGV[0]
 raise "Need file to be" if ! File.exist?(words)
@@ -12,6 +15,26 @@ prefix = ENV.fetch('hanziprefix')
 puts "https://www.strokeorder.com/"
 puts "https://ttsfree.online/"
 # puts prefix
+def all_these_md_generate_mess(hnz,pin,eng,path_md)
+  if File.exist?(path_md)
+    return "OK"
+  else
+    gen_md_file(hnz,pin,eng,path_md)
+    return "Generated"
+  end
+end
+
+def gen_md_file(hnz,pin,eng,path_md)
+  file_content = [
+    "---",
+    "layout: swrds",
+    "hnz: #{hnz}",
+    "pin: #{pin}",
+    "eng: \"#{eng}\"",
+    "---",
+  ]
+  File.write(path_md, file_content.join("\n"));
+end
 
 # Printus resultus aqius.
 data.each do |hnz,pin,eng, snd, gif, md|
@@ -20,7 +43,9 @@ data.each do |hnz,pin,eng, snd, gif, md|
   path_md  = File.join(prefix,"docs","_shortwords", md)
   es = File.exist?(path_snd) ? "OK" : "NO"
   eg = File.exist?(path_gif) ? "OK" : "NO" 
-  em = File.exist?(path_md) ? "OK" : "NO" 
+  em = all_these_md_generate_mess(hnz,pin,eng,path_md) 
   puts "#{hnz} = #{eng}: #{snd}:#{es} #{gif}:#{eg} #{md}:#{em}"
   
 end
+
+
