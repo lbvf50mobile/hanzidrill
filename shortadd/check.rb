@@ -5,7 +5,8 @@ words = ARGV[0]
 raise "Need file to be" if ! File.exist?(words)
 data = File.readlines(words).map{|line|
   hnz,pin,eng = line.split(" ")
-  [hnz,pin,eng,hnz+pin+".mp3",hnz+pin+".gif", hnz+pin+".md"]}
+  # In a md-files PinYin first to make it easy to autoextend.
+  [hnz,pin,eng,hnz+pin+".mp3",hnz+pin+".gif", pin+hnz+".md"]}
 
 prefix = ENV.fetch('hanziprefix')
 puts "https://www.strokeorder.com/"
@@ -16,7 +17,7 @@ puts "https://ttsfree.online/"
 data.each do |hnz,pin,eng, snd, gif, md|
   path_snd = File.join(prefix,"docs", "data", snd)
   path_gif = File.join(prefix, "docs", "data", gif)
-  path_md  = File.join(prefix,"_shortwords", md)
+  path_md  = File.join(prefix,"docs","_shortwords", md)
   es = File.exist?(path_snd) ? "OK" : "NO"
   eg = File.exist?(path_gif) ? "OK" : "NO" 
   em = File.exist?(path_md) ? "OK" : "NO" 

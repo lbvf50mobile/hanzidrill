@@ -3,3 +3,7 @@ collections:
   words:
     output: true
     permalink: /:name
+collections:
+  shortwords:
+    output: true
+    permalink: /:name

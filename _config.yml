@@ -6,3 +6,6 @@ collections:
   words:
     output: true
     permalink: /:name
+  shortwords:
+    output: true
+    permalink: /:name

@@ -17,10 +17,16 @@
 <body>
 <div class="menu">
   <h1>选择数字</h1>
+  <h2> Short Words:</h2>
+  {% for page in site.shortwords %}
+  <a href="{{site.baseurl}}/{{page.slug}}">{{page.hnz}} {{page.pin}}
+    ({{page.eng}})</a>
+  {% endfor %}
+  <h2> Words:</h2>
   {% for page in site.words %}
   <a href="{{site.baseurl}}/{{page.slug}}">{{page.title}}</a>
   {% endfor %}
-  <h2> Ok</h2>
+  <h2> Digits:</h2>
   {% for url in page.urls %}
   <a href="{{site.baseurl}}/{{url.path}}">{{url.name}}</a>
   {% endfor %}
