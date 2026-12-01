@@ -7,6 +7,8 @@ data = File.readlines(words).map{|line|
   hnz,pin,eng = line.split(" ")
   [hnz,pin,eng,hnz+pin+".mp3",hnz+pin+".gif", hnz+pin+".md"]}
 
+prefix = ENV.fetch('hanziprefix')
+puts prefix
 
 # Printus resultus aqius.
 data.each do |hnz,pin,eng, snd, gif, md|
