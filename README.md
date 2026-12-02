@@ -54,3 +54,7 @@ What I need is just download a gif and a sound file from the:
 
 Because this manual adding Hanzi took to many menthal enery and it "lasts for
 ever", need some tool to grow the number of characters in semiautomatic way.
+
+Also I have an idea to filter out string from `wrds.txt` full filled with all
+mp3, gif, md vector. No need additional info on a screen while extendig
+the dataset.

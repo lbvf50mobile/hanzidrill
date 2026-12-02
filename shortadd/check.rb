@@ -44,8 +44,9 @@ data.each do |hnz,pin,eng, snd, gif, md|
   es = File.exist?(path_snd) ? "OK" : "NO"
   eg = File.exist?(path_gif) ? "OK" : "NO" 
   em = all_these_md_generate_mess(hnz,pin,eng,path_md) 
+  # Filter already added strings.
+  next if [es,eg,em].all?{|x| x == "OK"}
   puts "#{hnz} = #{eng}: #{snd}:#{es} #{gif}:#{eg} #{md}:#{em}"
-  
 end
 
 
