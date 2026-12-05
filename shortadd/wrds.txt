@@ -9,3 +9,6 @@
 狗 gǒu dog_blogns_to_dogs
 好 hǎo good_convinient_nice
 喝 hē drink
+和 hé peaceful
+很 hěn very
+回 huí return_comeback
