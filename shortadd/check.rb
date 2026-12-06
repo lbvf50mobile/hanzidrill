@@ -46,7 +46,8 @@ data.each do |hnz,pin,eng, snd, gif, md|
   em = all_these_md_generate_mess(hnz,pin,eng,path_md) 
   # Filter already added strings.
   next if [es,eg,em].all?{|x| x == "OK"}
-  puts "#{hnz} = #{eng}: #{snd}:#{es} #{gif}:#{eg} #{md}:#{em}"
+  url = "https://www.strokeorder.com/chinese/#{hnz}"
+  puts "#{hnz} = #{eng}: #{snd}:#{es} #{gif}:#{eg} #{url} md:#{em}"
 end
 
 
