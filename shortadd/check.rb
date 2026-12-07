@@ -37,6 +37,7 @@ def gen_md_file(hnz,pin,eng,path_md)
 end
 
 # Printus resultus aqius.
+urls = []
 data.each do |hnz,pin,eng, snd, gif, md|
   path_snd = File.join(prefix,"docs", "data", snd)
   path_gif = File.join(prefix, "docs", "data", gif)
@@ -47,7 +48,10 @@ data.each do |hnz,pin,eng, snd, gif, md|
   # Filter already added strings.
   next if [es,eg,em].all?{|x| x == "OK"}
   url = "https://www.strokeorder.com/chinese/#{hnz}"
-  puts "#{hnz} = #{eng}: #{snd}:#{es} #{gif}:#{eg} #{url} md:#{em}"
+  urls.push(url)
+  puts "#{hnz} = #{eng}:\t#{snd}:#{es}\t#{gif}:#{eg}\t#{path_md}:#{em}"
 end
-
-
+if ! urls.empty?
+  puts "Urls:"
+  urls.each{|x| puts x}
+end
