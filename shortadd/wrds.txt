@@ -16,3 +16,6 @@
 几 jǐ how_many
 家 jiā family_home_homie
 叫 jiào shout_sound_call
+开 kāi open_lead_include
+看 kàn look_read_visit
+块 kuài piece_snatch
