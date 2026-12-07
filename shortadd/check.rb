@@ -49,7 +49,7 @@ data.each do |hnz,pin,eng, snd, gif, md|
   next if [es,eg,em].all?{|x| x == "OK"}
   url = "https://www.strokeorder.com/chinese/#{hnz}"
   urls.push(url)
-  puts "#{hnz} = #{eng}:\t#{snd}:#{es}\t#{gif}:#{eg}\t#{path_md}:#{em}"
+  puts "#{hnz} = #{eng}:\t#{snd}:#{es}\t#{gif}:#{eg}\t#{md}:#{em}"
 end
 if ! urls.empty?
   puts "Urls:"
