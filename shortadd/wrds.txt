@@ -19,3 +19,7 @@
 开 kāi open_lead_include
 看 kàn look_read_visit
 块 kuài piece_snatch
+来 lái arrive_to_visit
+了 le verb_suffix_finish
+冷 lěng cold_chill
+里 lǐ inside_in
