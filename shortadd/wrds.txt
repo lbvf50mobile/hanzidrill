@@ -23,3 +23,6 @@
 了 le verb_suffix_finish
 冷 lěng cold_chill
 里 lǐ inside_in
+吗 ma question_particle
+买 mǎi buy
+猫 māo cat
