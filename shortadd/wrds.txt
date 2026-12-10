@@ -26,3 +26,5 @@
 吗 ma question_particle
 买 mǎi buy
 猫 māo cat
+没 méi negative_particle
+哪 nǎ which
