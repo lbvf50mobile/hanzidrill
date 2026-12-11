@@ -28,3 +28,5 @@
 猫 māo cat
 没 méi negative_particle
 哪 nǎ which
+那 nà that_in_case
+呢 ne question_particle_ĉu
