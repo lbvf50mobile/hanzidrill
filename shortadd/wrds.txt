@@ -33,3 +33,6 @@
 能 néng be_able_capable
 你 nǐ your_you
 年 nián year
+钱 qián money
+请 qǐng please_ask_invite
+去 qù leave_departure_walk
