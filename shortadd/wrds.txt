@@ -36,3 +36,6 @@
 钱 qián money
 请 qǐng please_ask_invite
 去 qù leave_departure_walk
+热 rè hot_hobby_fashion
+人 rén man_men_people
+日 rì sun_sunny_dey_date
