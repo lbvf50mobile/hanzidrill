@@ -43,3 +43,7 @@
 少 shǎo few_rare
 谁 shuí who_whose
 谁 shéi who_whose
+岁 suì years
+他 tā he_his
+她 tā she_her
+听 tīng listen
