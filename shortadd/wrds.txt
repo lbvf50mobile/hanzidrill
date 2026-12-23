@@ -47,3 +47,6 @@
 他 tā he_his
 她 tā she_her
 听 tīng listen
+太 tài too_much
+喂 wèi feed_hey_hallo
+我 wǒ my_I_our
